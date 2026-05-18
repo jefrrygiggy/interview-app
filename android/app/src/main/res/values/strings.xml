@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">青衿面途</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_question">题库</string>
+    <string name="nav_chat">AI问答</string>
+    <string name="nav_note">面经</string>
+    <string name="nav_mine">我的</string>
+
+    <string name="daily_brief">今日简报</string>
+    <string name="today_review">待复习</string>
+    <string name="days_until_interview">距面试</string>
+    <string name="new_unknown">新不会</string>
+    <string name="start_review">开始复习</string>
+    <string name="mock_interview">模拟面试</string>
+    <string name="start_focus">开始专注</string>
+    <string name="today_review_title">今日待复习</string>
+
+    <string name="all">全部</string>
+    <string name="unknown">不会</string>
+    <string name="learning">学习中</string>
+    <string name="mastered">已掌握</string>
+    <string name="add">添加</string>
+
+    <string name="ai_chat">AI 问答</string>
+    <string name="mark_unknown">标记不会</string>
+    <string name="send">发送</string>
+    <string name="input_hint">输入你的问题…</string>
+
+    <string name="interview_notes">面经</string>
+    <string name="add_note">添加面经</string>
+    <string name="ai_answer">AI 智能解答</string>
+    <string name="generate_report">生成复盘报告</string>
+    <string name="interview_review">面试复盘记录</string>
+
+    <string name="focus_timer">专注计时</string>
+    <string name="weekly_report">本周专注分析</string>
+    <string name="mock_title">模拟面试</string>
+    <string name="my_profile">我的</string>
+
+    <string name="inbox_title">稍后队列</string>
+    <string name="reminder_title">学习提醒</string>
+</resources>

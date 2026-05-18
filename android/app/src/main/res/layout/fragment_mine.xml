@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 今日概况 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="今日概况"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:elevation="2dp">
+                <TextView android:id="@+id/tvFocusMin" android:text="0"
+                    android:textColor="#4A90D9" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:text="专注(分钟)" android:textColor="#999999" android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:elevation="2dp">
+                <TextView android:id="@+id/tvReviewCnt" android:text="0"
+                    android:textColor="#5BA0E8" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:text="复习题数" android:textColor="#999999" android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_weight="1"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:elevation="2dp">
+                <TextView android:id="@+id/tvInterrupt" android:text="0"
+                    android:textColor="#E87A5A" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:text="中断次数" android:textColor="#999999" android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 标签掌握率 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="各标签掌握率"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="#FFFFFF">
+                <com.github.mikephil.charting.charts.HorizontalBarChart
+                    android:id="@+id/chartTag"
+                    android:layout_width="match_parent"
+                    android:layout_height="260dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- 模拟面试得分趋势 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="模拟面试得分趋势"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:background="#FFFFFF">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartScore"
+                    android:layout_width="match_parent"
+                    android:layout_height="240dp" />
+
+                <TextView
+                    android:id="@+id/tvScoreEmpty"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:gravity="center"
+                    android:text="暂无模拟面试记录"
+                    android:textColor="#BBBBBB"
+                    android:textSize="14sp"
+                    android:visibility="visible" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <View android:layout_height="16dp" android:layout_width="match_parent" />
+
+    </LinearLayout>
+</ScrollView>

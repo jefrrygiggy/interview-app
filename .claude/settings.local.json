@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug)",
+      "Bash(./gradlew clean *)",
+      "Bash(curl -s http://117.72.104.84:8081/api/stats/brief)"
+    ]
+  }
+}

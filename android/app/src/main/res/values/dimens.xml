@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Page -->
+    <dimen name="pageHorizontal">16dp</dimen>
+    <dimen name="pageTop">20dp</dimen>
+    <dimen name="pageBottom">24dp</dimen>
+
+    <!-- Card -->
+    <dimen name="cardRadius">12dp</dimen>
+    <dimen name="cardElevation">2dp</dimen>
+    <dimen name="cardPaddingH">16dp</dimen>
+    <dimen name="cardPaddingV">14dp</dimen>
+    <dimen name="cardMarginBottom">10dp</dimen>
+
+    <!-- Button -->
+    <dimen name="buttonHeight">44dp</dimen>
+    <dimen name="buttonRadius">8dp</dimen>
+    <dimen name="smallButtonRadius">6dp</dimen>
+    <dimen name="smallButtonPaddingH">12dp</dimen>
+    <dimen name="smallButtonPaddingV">6dp</dimen>
+
+    <!-- Chip -->
+    <dimen name="chipRadius">16dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="textPageTitle">22sp</dimen>
+    <dimen name="textSectionTitle">17sp</dimen>
+    <dimen name="textSubtitle">14sp</dimen>
+    <dimen name="textBody">14sp</dimen>
+    <dimen name="textCaption">12sp</dimen>
+    <dimen name="textSmall">10sp</dimen>
+    <dimen name="textMetric">28sp</dimen>
+    <dimen name="textButtonLabel">14sp</dimen>
+
+    <!-- Icon -->
+    <dimen name="iconSize">24dp</dimen>
+</resources>

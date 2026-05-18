@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_home" android:title="首页" />
+    <item android:id="@+id/nav_question" android:icon="@drawable/ic_question" android:title="题库" />
+    <item android:id="@+id/nav_chat" android:icon="@drawable/ic_chat" android:title="AI问答" />
+    <item android:id="@+id/nav_note" android:icon="@drawable/ic_note" android:title="面经" />
+    <item android:id="@+id/nav_mine" android:icon="@drawable/ic_mine" android:title="我的" />
+</menu>

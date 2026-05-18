@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary: Warm sage green -->
+    <color name="primary">#66A580</color>
+    <color name="primaryDark">#4D8A5A</color>
+    <color name="primaryLight">#E8F5EB</color>
+
+    <!-- Accent: Warm amber -->
+    <color name="accent">#FFB300</color>
+    <color name="accentLight">#FFF8E1</color>
+
+    <!-- Secondary: Muted olive -->
+    <color name="secondary">#7B8C6F</color>
+    <color name="secondaryLight">#F0F3EC</color>
+
+    <!-- Background / Surface -->
+    <color name="bg">#F8F6F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceVariant">#F0EDE8</color>
+    <color name="divider">#E8E4DE</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#2C2C2C</color>
+    <color name="textSecondary">#6B6B6B</color>
+    <color name="textHint">#9E9E9E</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Semantic: Status -->
+    <color name="success">#43A047</color>
+    <color name="successLight">#E8F5E9</color>
+    <color name="warning">#FFB300</color>
+    <color name="warningLight">#FFF8E1</color>
+    <color name="error">#D32F2F</color>
+    <color name="errorLight">#FFEBEE</color>
+    <color name="info">#5C9BD5</color>
+    <color name="infoLight">#E3F2FD</color>
+</resources>

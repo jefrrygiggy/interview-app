@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.InterviewApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#66A580</item>
+        <item name="colorPrimaryVariant">#4D8A5A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#7B8C6F</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorAccent">#FFB300</item>
+        <item name="android:statusBarColor">#66A580</item>
+    </style>
+</resources>
